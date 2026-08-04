@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Salus",
+    "slug": "salus-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#064e3b"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.salus.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "O Salus usa sua localização para mostrar áreas de risco e serviços de saúde próximos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#064e3b"
+      },
+      "package": "com.salus.app",
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"]
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
