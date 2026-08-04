@@ -21,7 +21,7 @@
 | **Curso** | *Técnico em Informática* |
 | **Disciplina** | *Design/UX/UI* |
 | **Professor(a)** | *Wesley Barato* |
-| **Data** | *[Agosto/2026* |
+| **Data** | *Agosto/2026* |
 
 O **Salus** é um app de monitoramento de saúde pessoal e rastreamento de
 doenças, pensado para funcionar com uma pulseira vestível (Salus Band) que
@@ -29,9 +29,6 @@ colhe sinais vitais em tempo real. O app indica hospitais com leitos
 disponíveis, mostra zonas de risco no mapa, permite agendar consultas médicas
 e conta com um assistente de chat para dúvidas de saúde e sobre o próprio app.
 
-> 📄 **Documentação completa** (explicando cada tela, tecnologia e decisão
-> técnica em detalhes, com glossário incluído) disponível em
-> [`docs/Salus_Documentacao.docx`](./docs/Salus_Documentacao.docx).
 
 ## 📱 Capturas de Tela
 
